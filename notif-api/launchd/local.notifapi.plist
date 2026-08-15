@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Plantilla de referencia. install.sh genera el plist real en ~/Library/LaunchAgents/ con rutas absolutas. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.notifapi</string>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>WorkingDirectory</key>
+	<string>NOTIF_API_ROOT</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>NOTIF_API_ROOT/.venv/bin/python</string>
+		<string>-m</string>
+		<string>app</string>
+	</array>
+	<key>StandardOutPath</key>
+	<string>HOME/Library/Logs/notif-api.log</string>
+	<key>StandardErrorPath</key>
+	<string>HOME/Library/Logs/notif-api.log</string>
+</dict>
+</plist>

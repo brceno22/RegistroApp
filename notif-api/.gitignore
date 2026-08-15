@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/*.jsonl
+data/*.jsonl.bak
+data/apps/*.jsonl
+!data/apps/.gitkeep
+.env

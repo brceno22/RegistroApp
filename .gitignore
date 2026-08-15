@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.env
+**/xcuserdata/
+**/DerivedData/
+**/build/
+**/*.xcuserstate
+
+# Datos locales de notificaciones (privacidad)
+notif-api/data/*.jsonl
+notif-api/data/*.jsonl.bak
+notif-api/data/apps/*.jsonl
+!notif-api/data/apps/.gitkeep
+notif-api/data/settings.json
